@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi there, I am Vivian 👋
 
-<!--
-**vivJoe/vivJoe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am building hands-on skills in Security Operations (SOC),focusing on log analysis, threat detection, and SIEM triage
+with a strong focus on practical labs and real-world scenerios.
 
-Here are some ideas to get you started:
+## Tools & Technologies
+- Wireshark
+- Splunk
+- Security Onions
+- Windows Event Viewer & Sysmon
+- TryHackMe
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Planned & In-Progess Projects
+- Wireshark Traffic Analysis - Network traffic capture and analysis
+- Windows Log Analysis - Investing Windows Event Logs and Sysmon events
+- TryHackMe Labs & Notes - Documented hands-on security labs
+
+## Career Goal
+To secure a cybersecurity internship or entry-level SOC role where I can apply practical skills in monotoring,
+triage, and incident investigation, while continuing to grow professionally.
